@@ -1,4 +1,4 @@
 interface:
   display_name: "Premium UI Design"
-  short_description: "Refine interface hierarchy, lighting and interactions"
+  short_description: "Design UI and generate CSS buttons with layered shadows"
   default_prompt: "Use $premium-ui-design to improve this interface while preserving the product identity and checking the result on desktop and mobile."

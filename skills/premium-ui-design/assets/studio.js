@@ -25,9 +25,11 @@
       </div>
       <div class="actions">
         <button id="theme" class="icon"></button>
-        <button id="view" class="secondary">${icon('<path d="m7 7-5 5 5 5m10-10 5 5-5 5M14 4l-4 16"/>')}<span>View CSS</span></button>
+        <button id="share" class="secondary" type="button" aria-label="Copy preset link" title="Copy a link with the color, radius, theme and layers">${icon('<path d="M9 15l6-6m-8 2-2 2a4.25 4.25 0 0 0 6 6l2-2m-2-10 2-2a4.25 4.25 0 0 1 6 6l-2 2"/>')}<span>Copy preset link</span></button>
+        <button id="view" class="secondary" aria-label="View CSS">${icon('<path d="m7 7-5 5 5 5m10-10 5 5-5 5M14 4l-4 16"/>')}<span>View CSS</span></button>
       </div>
     </header>
+    <div id="feedback" role="status"></div>
     <div class="workspace">
       <section class="canvas" aria-label="Button preview">
         <div class="compare" role="group" aria-label="Compare finishes">
@@ -68,11 +70,16 @@
       <p>Apply <code>premium-button</code> to a native button. Check focus and contrast on your own background.</p>
       <textarea id="code" readonly aria-label="Generated CSS" spellcheck="false"></textarea>
       <div class="row"><span id="copy-result" role="status"></span><button class="secondary" id="copy">Copy CSS</button></div>
+    </dialog>
+    <dialog id="manual" aria-labelledby="manual-title">
+      <div class="row"><h2 id="manual-title">Copy manually</h2><button class="icon" aria-label="Close" id="manual-close">${icon('<path d="M5 5l14 14M5 19 19 5"/>')}</button></div>
+      <p>Use your copy shortcut or the selection menu.</p>
+      <input type="text" id="manual-value" readonly aria-label="Selected text">
     </dialog>`;
 
   const defaults = () => Object.fromEntries(layers.map(([key]) => [key, true]));
   let settings = defaults(), flat = false, color = swatches[0][1], theme = "dark";
-  const dialog = document.querySelector("#studio dialog");
+  const dialog = $("code").closest("dialog");
   const button = $("download");
   const size = () => { $("size").textContent = `${button.offsetWidth} × ${button.offsetHeight} px`; };
   function render() {
@@ -150,5 +157,50 @@
     setTimeout(() => URL.revokeObjectURL(url), 10000);
   };
   new ResizeObserver(size).observe(button);
-  render();
+  let timer;
+  function announce(message) {
+    clearTimeout(timer);
+    $("feedback").textContent = message;
+    timer = setTimeout(() => { $("feedback").textContent = ""; }, 2800);
+  }
+  async function copyText(text, success) {
+    try {
+      await navigator.clipboard.writeText(text);
+      announce(success);
+    } catch {
+      $("manual-value").value = text;
+      $("manual").showModal();
+      $("manual-value").select();
+    }
+  }
+  $("manual-close").onclick = () => $("manual").close();
+  $("share").onclick = () => {
+    const link = StudioPreset.link({color, radius: $("radius").valueAsNumber, theme, settings, flat});
+    copyText(link, "Preset link copied");
+  };
+  if ($("install-copy")) $("install-copy").onclick = () => {
+    copyText($("install-command").textContent, "Install command copied");
+  };
+  function loadPreset() {
+    const preset = StudioPreset.parse(location.hash);
+    if (preset) {
+      ({color, settings, flat, theme} = preset);
+      $("radius").value = preset.radius;
+      $("hex-error").hidden = true;
+      $("hex").setAttribute("aria-invalid", "false");
+      $("hex").value = color.toUpperCase();
+    } else if (location.hash.startsWith("#v1-")) {
+      announce("Invalid preset. Current finish kept.");
+    }
+    render();
+  }
+  window.addEventListener("hashchange", loadPreset);
+  document.querySelectorAll("a[data-preset]").forEach(a => {
+    a.onclick = () => {
+      if (location.hash === a.hash) loadPreset();
+      button.focus({preventScroll: true});
+      button.scrollIntoView({block: "center"});
+    };
+  });
+  loadPreset();
 })();

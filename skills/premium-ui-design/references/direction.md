@@ -4,7 +4,7 @@
 
 Write a sentence that connects the visual choice to the material. “The print's broad ink shapes carry the page, so the surrounding type is quiet.” If the sentence could describe every site, get more specific.
 
-For an existing brand, look at nearby work and preserve its useful patterns. For a new brief, compare a few relevant public references where appropriate. Study what happens beyond the opening and at narrow sizes. Use observations about proportion, pacing or legibility. Create an original composition with cleared material.
+For an existing brand, compare nearby components in the local project. For a new brief, sketch two original layouts using the same supplied words and assets. Compare proportions, pacing and legibility at wide and narrow widths. Use only the supplied material and the examples below. Keep the comparison offline.
 
 | Brief | Visual anchor | Next decision | Compact adaptation |
 | --- | --- | --- | --- |

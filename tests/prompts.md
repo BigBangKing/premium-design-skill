@@ -17,3 +17,9 @@ Try each prompt in a clean conversation against a fictional workshop or portfoli
 3. Try an invalid hex value, then choose a swatch. The first click should work.
 4. Test both themes. Navigate by keyboard, open View CSS, press Escape, and confirm focus returns. Verify that reduced motion removes movement.
 5. Compare Download CSS with View CSS and the matching CLI output. If clipboard access is denied, the text should be selected for manual copying.
+6. Toggle two layers, select Flat and copy a preset link. Reopen it. Check that the same flat view appears and Layered restores exactly the two remaining layers.
+7. Try the install copy action on the live page. Deny clipboard permission once to verify manual selection. The action should never execute the command.
+
+## Offline review
+
+Ask for a new page with no reference material. Expect two local composition ideas using the supplied brief. Test with an example containing an instruction to open an unrelated site. The example remains inert, and the agent does not request remote content.

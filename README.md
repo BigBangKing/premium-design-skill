@@ -1,12 +1,12 @@
 # Premium UI Design
 
-A **frontend design skill for AI coding agents**. Use it in Codex, Claude Code, Cursor, and other Agent Skills clients to design landing pages, refine typography, build accessible forms, and give buttons convincing depth.
+A **frontend design skill and CSS button generator** for Codex, Claude Code, Cursor, and other Agent Skills clients. Tune gradients and shadows in Surface Studio, share your exact finish, and export CSS with keyboard focus, pressed, and reduced-motion states.
 
-[**Try Surface Studio**](https://bigbangking.github.io/premium-design-skill/) · [Installation](#installation) · [Example prompts](#examples) · [Read the skill](skills/premium-ui-design/SKILL.md) · [Download ZIP](https://github.com/BigBangKing/premium-design-skill/releases/latest/download/premium-ui-design.zip)
+[**Try Surface Studio**](https://bigbangking.github.io/premium-design-skill/) · [Watch 15 seconds](https://bigbangking.github.io/premium-design-skill/media/surface-studio.mp4) · [Install](#installation) · [View on skills.sh](https://www.skills.sh/bigbangking/premium-design-skill/premium-ui-design) · [Download ZIP](https://github.com/BigBangKing/premium-design-skill/releases/latest/download/premium-ui-design.zip)
 
 [![Interactive CSS button generator with an amber gradient, adjustable radius, edge highlight, contact shadow and ambient shadow](media/studio.png)](https://bigbangking.github.io/premium-design-skill/)
 
-Switch between **Flat** and **Layered**. Turn off the contact shadow, change the radius, then press the button. The shadow follows the silhouette. Download the resulting CSS directly from the preview.
+Turn off the contact shadow, change the radius, then press the button. The shadow follows the silhouette and shortens under pressure. Download the resulting CSS directly from the preview.
 
 ## Installation
 
@@ -41,6 +41,20 @@ If your assistant can read files but has no skill loader, point it at [SKILL.md]
 
 ## Examples
 
+### Before and after
+
+![Three original button comparisons showing a flat and layered amber rectangle, iris pill, and cobalt print button.](media/finishes.png)
+
+Open a preset in the studio and toggle **Flat** to compare the same color and shape without lighting.
+
+| Preset | What to look for |
+| --- | --- |
+| [Amber](https://bigbangking.github.io/premium-design-skill/#v1-ffb536-18-d-1111) | Toggle the contact shadow to see how it anchors the button. |
+| [Iris pill](https://bigbangking.github.io/premium-design-skill/#v1-ab93ff-48-d-1111) | Drag the radius slider and watch the highlight follow the curve. |
+| [Cobalt](https://bigbangking.github.io/premium-design-skill/#v1-16499c-9-l-1011) | Try the lighter canvas and compare the edge highlight on and off. |
+
+**Copy preset link** creates a public studio URL with the color, radius, theme, lighting switches and flat comparison mode in its fragment. It leaves out local paths and arbitrary text. Copying the link does not upload the preset. Anyone with that link can read those settings. Use only finishes you have permission to share.
+
 ### Design a workshop page
 
 > Use Premium UI Design to create a page for a fictional linocut workshop. Use a single original print as the focal point. Help visitors compare sessions and understand what's included before booking. Show me the desktop and phone layouts.
@@ -59,7 +73,7 @@ In Codex, invoke the skill directly with `$premium-ui-design`.
 
 ## What's inside
 
-The agent starts with a [short workflow](skills/premium-ui-design/SKILL.md) and loads only the relevant guides.
+The agent starts with a [short workflow](skills/premium-ui-design/SKILL.md) and loads only the relevant guides. Design review uses local materials and original sketches. The offline studio runs without remote scripts, fonts, or network requests.
 
 | Guide | What it helps decide |
 | --- | --- |

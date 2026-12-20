@@ -1,0 +1,13 @@
+{
+  "$schema": "https://skills.sh/schemas/skills.sh.schema.json",
+  "notGrouped": "bottom",
+  "groupings": [
+    {
+      "title": "Frontend Design",
+      "description": "Design accessible interfaces and try CSS gradients, layered shadows, and button states in Surface Studio.",
+      "skills": [
+        "premium-ui-design"
+      ]
+    }
+  ]
+}
