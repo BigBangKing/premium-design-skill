@@ -93,8 +93,12 @@ Run `node --test` with a current Node.js release. Tests cover thousands of color
 
 When reporting [issues](https://github.com/BigBangKing/premium-design-skill/issues), use a minimal, original example that you can share publicly.
 
-## Credits and license
+## Credits and inspiration
 
-Premium UI Design adapts composition, writing, and responsive review techniques from [Taste Skill by Leonxlnx](https://github.com/Leonxlnx/taste-skill/tree/bada7b70eb0c0f0d59ebfeac5c3022d54646b0eb). It adds an interactive lighting studio, a CSS generator, and guides for typography, form interactions and accessibility. The skill runs independently and can coexist with Taste Skill.
+Premium UI Design adapts composition, interface writing, and responsive review techniques from [Taste Skill](https://github.com/Leonxlnx/taste-skill/tree/bada7b70eb0c0f0d59ebfeac5c3022d54646b0eb) (`design-taste-frontend`) by Leonxlnx. [Impeccable](https://github.com/pbakaus/impeccable) by Paul Bakaus inspired the distinction between critiquing a design and refining it.
+
+Surface Studio and the CSS generator are original to Premium UI Design. You can use the skill independently or alongside either project.
+
+## License
 
 Built for the [Agent Skills format](https://agentskills.io/specification). Released under the [MIT License](LICENSE). The [installed license file](skills/premium-ui-design/LICENSE.txt) includes the upstream MIT notice.

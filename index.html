@@ -3,24 +3,27 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Premium UI Design — CSS Button &amp; Shadow Studio</title>
-  <meta name="description" content="Build a tactile CSS button. Compare gradients, edge highlights, and layered shadows in light and dark themes, then copy the CSS or install the frontend design skill.">
+  <title>CSS Button Generator with Layered Shadows | Premium UI Design</title>
+  <meta name="description" content="Design a CSS button with gradients and layered shadows, check text contrast, and copy the CSS. Try the frontend design skill for Codex, Claude Code, and Cursor.">
   <link rel="stylesheet" href="skills/premium-ui-design/assets/studio.css">
   <style id="generated"></style>
   <script defer src="skills/premium-ui-design/assets/surface.js"></script>
   <script defer src="skills/premium-ui-design/assets/studio.js"></script>
   <link rel="canonical" href="https://bigbangking.github.io/premium-design-skill/">
-  <meta property="og:title" content="Premium UI Design — Surface Studio">
-  <meta property="og:description" content="Explore button lighting, test gradient contrast, and download CSS. A frontend design skill for AI coding agents.">
+  <meta property="og:title" content="Surface Studio — CSS Button Generator by Premium UI Design">
+  <meta property="og:description" content="Tune gradients, highlights, and shadows in a live preview. Check the text contrast, then download the button CSS.">
   <meta property="og:image" content="https://bigbangking.github.io/premium-design-skill/media/studio.png">
   <meta property="og:url" content="https://bigbangking.github.io/premium-design-skill/">
   <meta property="og:type" content="website">
   <meta name="twitter:card" content="summary_large_image">
   <style>
-    footer { display: flex; flex-wrap: wrap; gap: 16px 32px; align-items: center; justify-content: space-between; padding-bottom: 32px; }
-    footer p { max-width: 590px; margin: 6px 0 0; font-size: 15px; color: var(--quiet); }
-    footer a { color: var(--ink); text-underline-offset: .23em; }
-    footer nav { display: flex; gap: 22px; font-size: 15px; flex-wrap: wrap; }
+    footer { display: grid; grid-template-columns: 1.2fr 1fr; gap: 24px 6%; padding: 0 4px 32px; }
+    footer p { margin: 6px 0 0; font-size: 15px; line-height: 1.55; color: var(--quiet); }
+    footer a { color: var(--ink); text-underline-offset: .23em; text-decoration-color: var(--quiet); }
+    footer a:hover { text-decoration-color: var(--hot); }
+    footer nav { display: flex; flex-wrap: wrap; gap: 8px 20px; margin-top: 10px; font-size: 15px; }
+    footer small { grid-column: 1 / -1; color: var(--quiet); line-height: 1.6; }
+    @media (max-width: 810px) { footer { grid-template-columns: 1fr; } }
   </style>
 </head>
 <body>
@@ -28,14 +31,19 @@
   <noscript>Enable JavaScript to edit the button and export CSS.</noscript>
   <footer>
     <div>
-      <h2>Frontend design skill for AI coding agents</h2>
-      <p>Compare a flat button with layered CSS shadows and a gradient. The text contrast estimate covers the opaque fill. Check the finished control against your page.</p>
+      <h2>CSS button generator</h2>
+      <p>Toggle the contact shadow to see how it anchors the button. Adjust the gradient and ambient shadow, then copy the CSS. The contrast estimate covers the button fill only.</p>
     </div>
-    <nav aria-label="Project">
-      <a href="https://github.com/BigBangKing/premium-design-skill#installation">Install the skill</a>
-      <a href="https://github.com/BigBangKing/premium-design-skill#examples">Examples</a>
-      <a href="https://github.com/BigBangKing/premium-design-skill">GitHub</a>
-    </nav>
+    <div>
+      <h2>Frontend design skill</h2>
+      <p>Use Premium UI Design with Codex, Claude Code, or Cursor to refine typography, spacing, and interaction states.</p>
+      <nav aria-label="Project">
+        <a href="https://github.com/BigBangKing/premium-design-skill#installation">Install the skill</a>
+        <a href="https://github.com/BigBangKing/premium-design-skill#examples">Example prompts</a>
+        <a href="https://github.com/BigBangKing/premium-design-skill">GitHub</a>
+      </nav>
+    </div>
+    <small>Premium UI Design adapts guidance from <a href="https://github.com/Leonxlnx/taste-skill">Taste Skill</a> by Leonxlnx and draws inspiration from <a href="https://github.com/pbakaus/impeccable">Impeccable</a> by Paul Bakaus.</small>
   </footer>
 </body>
 </html>
